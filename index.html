@@ -1,92 +1,358 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HSC IT Practical Codebook</title>
+<!DOCTYPE html>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0b1020;
-            color: white;
-        }
-
-        header {
-            background: #172640;
-            padding: 30px;
-            text-align: center;
-        }
-
-        h1 {
-            color: #69d2ff;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 30px auto;
-            padding: 15px;
-        }
-
-        .subject {
-            background: #17243b;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 12px;
-        }
-
-        .subject h2 {
-            color: #69d2ff;
-        }
-
-        li {
-            padding: 7px;
-        }
-    </style>
-</head>
-
-<body>
-
-<header>
-    <h1>HSC IT CODEBOOK</h1>
-    <p>All Practical Codes in One Place</p>
-</header>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>IT Codes</title><style>*{box-sizing:border-box}body{margin:0;background:#0b1020;color:#f4f7fb;font:16px/1.5 Arial,sans-serif}main{max-width:1050px;margin:24px auto;padding:0 16px}.subject{margin:30px 0 12px;color:#66d0ff;font-size:22px}.sop{background:#17243b;border:1px solid #2a3c59;border-radius:12px;margin:12px 0;padding:16px}.sop h3{margin:0 0 10px;font-size:17px;color:#fff}.codehead{display:flex;justify-content:flex-end;margin:0 0 8px}button{background:#1687bd;color:white;border:0;border-radius:6px;padding:7px 12px;font-weight:bold;cursor:pointer}pre{margin:0;background:#080d18;border:1px solid #29374c;border-radius:8px;padding:14px;overflow:auto;white-space:pre;max-height:520px}code{font:13px/1.5 Consolas,monospace;color:#dceaff}@media(max-width:600px){.sop{padding:12px}pre{font-size:12px}}</style></head><body>
 
 <main>
+<section id="advanced-web-designing"><h2 class="subject">Advanced Web Designing</h2><article class="sop" id="sop-1"><h3>SOP 1</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-1',this)" type="button">Copy Code</button></div>
+<pre><code id="code-1">&lt;!-- index.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;ABC College&lt;/title&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="description" content="ABC College Profile"&gt;
+  &lt;meta name="keywords" content="college, education, admission"&gt;
+  &lt;meta name="author" content="Student"&gt;
+  &lt;style&gt;
+    body { font-family: Arial; background: #eef5ff; margin: 30px; }
+    h1 { color: navy; text-align: center; }
+    p { font-size: 18px; }
+    img { width: 250px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;ABC College&lt;/h1&gt;
+  &lt;p&gt;Welcome to &lt;b&gt;ABC College&lt;/b&gt;. We provide &lt;i&gt;quality education&lt;/i&gt; for students.&lt;/p&gt;
+  &lt;p&gt;&lt;u&gt;Courses available:&lt;/u&gt; Science, Commerce and Arts.&lt;/p&gt;
+  &lt;img src="college.jpg" alt="College image"&gt;
+  &lt;p&gt;&lt;a href="page2.html"&gt;Click here for Admission Form&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 
-    <div class="subject">
-        <h2>Advanced Web Designing</h2>
-        <ol>
-            <li>SOP 1 - HTML5 Website</li>
-            <li>SOP 2</li>
-            <li>SOP 3</li>
-            <li>SOP 5</li>
-            <li>SOP 6</li>
-        </ol>
-    </div>
+&lt;!-- page2.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;College Admission Form&lt;/title&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;style&gt;
+    body { font-family: Arial; background: #f2f2f2; }
+    form { background: white; padding: 20px; width: 320px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;College Admission Form&lt;/h2&gt;
+  &lt;form&gt;
+    Name: &lt;input type="text" required&gt;&lt;br&gt;&lt;br&gt;
+    Email: &lt;input type="email" required&gt;&lt;br&gt;&lt;br&gt;
+    Mobile: &lt;input type="tel"&gt;&lt;br&gt;&lt;br&gt;
+    Date of Birth: &lt;input type="date"&gt;&lt;br&gt;&lt;br&gt;
+    Course: &lt;select&gt;&lt;option&gt;Science&lt;/option&gt;&lt;option&gt;Commerce&lt;/option&gt;&lt;option&gt;Arts&lt;/option&gt;&lt;/select&gt;&lt;br&gt;&lt;br&gt;
+    Address: &lt;textarea&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+    &lt;input type="submit" value="Submit"&gt;
+  &lt;/form&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Back to Home&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-2"><h3>SOP 2</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-2',this)" type="button">Copy Code</button></div>
+<pre><code id="code-2">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Tourist Places&lt;/title&gt;
+  &lt;style&gt;
+    .left { background-color: #fffde7; width: 45%; padding: 12px; float: left; box-sizing: border-box; }
+    .right { background-color: #f8d7e5; width: 55%; padding: 12px; float: left; box-sizing: border-box; }
+    .content { overflow: auto; border: 1px solid black; font-size: 20px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header style="background-color: lightblue; color: deeppink; text-align: center; padding: 25px; font-size: 32px; font-weight: bold;"&gt;
+    Tourist places
+  &lt;/header&gt;
+  &lt;div class="content"&gt;
+    &lt;section class="left"&gt;
+      &lt;b&gt;City&lt;/b&gt;&lt;br&gt;
+      1. Pune&lt;br&gt;2. Banglore&lt;br&gt;3. Hyderabad&lt;br&gt;4. Delhi
+    &lt;/section&gt;
+    &lt;section class="right"&gt;
+      Tourist places in Pune
+      &lt;ul&gt;
+        &lt;li&gt;Shanivarwada&lt;/li&gt;
+        &lt;li&gt;Kelkar Museum&lt;/li&gt;
+        &lt;li&gt;Sinhgad fort&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-3"><h3>SOP 3</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-3',this)" type="button">Copy Code</button></div>
+<pre><code id="code-3">&lt;!-- page1.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Travel Booking&lt;/title&gt;&lt;link rel="stylesheet" href="style.css"&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Travel Booking&lt;/h1&gt;
+  &lt;form action="page2.html"&gt;
+    Traveller Name: &lt;input type="text" required&gt;&lt;br&gt;&lt;br&gt;
+    Date of Travel: &lt;input type="date" required&gt;&lt;br&gt;&lt;br&gt;
+    Telephone Number: &lt;input type="tel" required&gt;&lt;br&gt;&lt;br&gt;
+    &lt;button type="submit"&gt; &lt;img src="submit.png" alt="Submit" width="90"&gt; &lt;/button&gt;
+  &lt;/form&gt;
+  &lt;p&gt;&lt;a href="page2.html"&gt;View Travel Details&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 
-    <div class="subject">
-        <h2>JavaScript</h2>
-        <ol>
-            <li>SOP 2</li>
-            <li>SOP 4</li>
-            <li>SOP 5</li>
-            <li>SOP 6</li>
-        </ol>
-    </div>
+&lt;!-- page2.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Travel Details&lt;/title&gt;&lt;link rel="stylesheet" href="style.css"&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Travel Details&lt;/h1&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Name of transporter - Air Asia&lt;/li&gt;
+    &lt;li&gt;Time - 09:30 am&lt;/li&gt;
+    &lt;li&gt;Seat no - B39&lt;/li&gt;
+    &lt;li&gt;Destination - Delhi&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;a href="page1.html"&gt;Back to Booking&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 
-    <div class="subject">
-        <h2>PHP</h2>
-        <ol>
-            <li>SOP 1</li>
-            <li>SOP 4</li>
-            <li>SOP 6</li>
-        </ol>
-    </div>
+&lt;!-- style.css --&gt;
+body { font-family: Arial; background: #eef4ff; margin: 30px; }
+h1 { color: navy; background: lightblue; padding: 15px; }
+form, ul { background: white; border: 1px solid #555; padding: 20px; width: 360px; }
+li { margin: 10px; }</code></pre></article><article class="sop" id="sop-4"><h3>SOP 5</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-4',this)" type="button">Copy Code</button></div>
+<pre><code id="code-4">&lt;!-- audio.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Audio&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Audio with autoplay&lt;/h2&gt;
+  &lt;audio controls autoplay loop&gt;
+    &lt;source src="song.mp3" type="audio/mpeg"&gt;
+    Your browser does not support audio.
+  &lt;/audio&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 
-</main>
+&lt;!-- audio1.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Audio Formats&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Audio with multiple formats&lt;/h2&gt;
+  &lt;audio controls&gt;
+    &lt;source src="song.wav" type="audio/wav"&gt;
+    &lt;source src="song.mp3" type="audio/mpeg"&gt;
+    &lt;source src="song.ogg" type="audio/ogg"&gt;
+    Your browser does not support audio.
+  &lt;/audio&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-5"><h3>SOP 6</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-5',this)" type="button">Copy Code</button></div>
+<pre><code id="code-5">&lt;!-- video.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Video&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Video with autoplay&lt;/h2&gt;
+  &lt;video width="150" height="150" autoplay&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    Your browser does not support video.
+  &lt;/video&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 
-</body>
-</html>
+&lt;!-- video1.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Video Formats&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Video with controls and multiple formats&lt;/h2&gt;
+  &lt;video width="300" height="300" controls&gt;
+    &lt;source src="movie.webm" type="video/webm"&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    &lt;source src="movie.ogv" type="video/ogg"&gt;
+    Your browser does not support video.
+  &lt;/video&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article></section><section id="javascript"><h2 class="subject">JavaScript</h2><article class="sop" id="sop-6"><h3>SOP 2</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-6',this)" type="button">Copy Code</button></div>
+<pre><code id="code-6">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Information Form&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Information Form&lt;/h2&gt;
+  &lt;form onsubmit="alert('Form submitted successfully!')"&gt;
+    Your Name: &lt;input type="text" required&gt;&lt;br&gt;&lt;br&gt;
+    Address: &lt;textarea required placeholder="permanent address" onfocus="this.placeholder=''"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+    Contact: &lt;input type="tel" required pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits"&gt;&lt;br&gt;&lt;br&gt;
+    E-mail: &lt;input type="email" required pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$" title="Enter a valid email address"&gt;&lt;br&gt;&lt;br&gt;
+    &lt;input type="submit" value="Submit"&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-7"><h3>SOP 4</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-7',this)" type="button">Copy Code</button></div>
+<pre><code id="code-7">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Palindrome&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Palindrome Checker&lt;/h2&gt;
+  Enter a string: &lt;input type="text" id="str"&gt;
+  &lt;button onclick="checkPalindrome()"&gt;Check&lt;/button&gt;
+  &lt;p id="result"&gt;&lt;/p&gt;
+  &lt;script&gt;
+    function checkPalindrome() {
+      var s = document.getElementById("str").value;
+      var reverse = s.split("").reverse().join("");
+      if (s.toLowerCase() === reverse.toLowerCase()) {
+        document.getElementById("result").innerHTML = s + " is a palindrome.";
+      } else {
+        document.getElementById("result").innerHTML = s + " is not a palindrome.";
+      }
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-8"><h3>SOP 5</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-8',this)" type="button">Copy Code</button></div>
+<pre><code id="code-8">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Temperature Conversion&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Temperature Conversion&lt;/h2&gt;
+  Celsius: &lt;input type="number" id="c"&gt;
+  &lt;button onclick="toFahrenheit()"&gt;Convert to Fahrenheit&lt;/button&gt;&lt;br&gt;&lt;br&gt;
+  Fahrenheit: &lt;input type="number" id="f"&gt;
+  &lt;button onclick="toCelsius()"&gt;Convert to Celsius&lt;/button&gt;
+  &lt;p id="answer"&gt;&lt;/p&gt;
+  &lt;script&gt;
+    function toFahrenheit() {
+      var c = parseFloat(document.getElementById("c").value);
+      var f = (c * 9 / 5) + 32;
+      document.getElementById("answer").innerHTML = c + " Celsius = " + f + " Fahrenheit";
+    }
+    function toCelsius() {
+      var f = parseFloat(document.getElementById("f").value);
+      var c = (f - 32) * 5 / 9;
+      document.getElementById("answer").innerHTML = f + " Fahrenheit = " + c + " Celsius";
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-9"><h3>SOP 6</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-9',this)" type="button">Copy Code</button></div>
+<pre><code id="code-9">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Average and Grades&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Student Average and Grade&lt;/h2&gt;
+  &lt;script&gt;
+    var total = 0;
+    for (var i = 1; i &lt;= 6; i++) {
+      var mark = parseFloat(prompt("Enter marks of subject " + i + " (out of 100):"));
+      total = total + mark;
+    }
+    var average = total / 6;
+    var grade;
+    if (average &gt;= 91 &amp;&amp; average &lt;= 100) grade = "A";
+    else if (average &gt;= 81) grade = "B";
+    else if (average &gt;= 71) grade = "C";
+    else if (average &gt;= 61) grade = "D";
+    else if (average &gt;= 35) grade = "F";
+    else grade = "Below passing range";
+    document.write("Total Marks = " + total + "&lt;br&gt;");
+    document.write("Average Marks = " + average.toFixed(2) + "&lt;br&gt;");
+    document.write("Grade = " + grade);
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article></section><section id="php"><h2 class="subject">PHP</h2><article class="sop" id="sop-10"><h3>SOP 1</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-10',this)" type="button">Copy Code</button></div>
+<pre><code id="code-10">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Voting Eligibility&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Voting Eligibility&lt;/h2&gt;
+  &lt;form method="post"&gt;
+    Enter your age: &lt;input type="number" name="age" required&gt;
+    &lt;input type="submit" name="submit" value="Check"&gt;
+  &lt;/form&gt;
+  &lt;?php
+  function checkEligibility($age) {
+      if ($age &gt;= 18) {
+          return "You are eligible to vote.";
+      } else {
+          return "You are not eligible to vote.";
+      }
+  }
+  if (isset($_POST['submit'])) {
+      $age = $_POST['age'];
+      echo checkEligibility($age);
+  }
+  ?&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-11"><h3>SOP 4</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-11',this)" type="button">Copy Code</button></div>
+<pre><code id="code-11">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Student Marks&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Student Marks&lt;/h2&gt;
+  &lt;form method="post"&gt;
+    English: &lt;input type="number" name="english" min="0" max="100" required&gt;&lt;br&gt;&lt;br&gt;
+    Hindi: &lt;input type="number" name="hindi" min="0" max="100" required&gt;&lt;br&gt;&lt;br&gt;
+    Marathi: &lt;input type="number" name="marathi" min="0" max="100" required&gt;&lt;br&gt;&lt;br&gt;
+    Maths: &lt;input type="number" name="maths" min="0" max="100" required&gt;&lt;br&gt;&lt;br&gt;
+    Information Technology: &lt;input type="number" name="it" min="0" max="100" required&gt;&lt;br&gt;&lt;br&gt;
+    &lt;input type="submit" name="submit" value="Calculate"&gt;
+  &lt;/form&gt;
+  &lt;?php
+  if (isset($_POST['submit'])) {
+      $marks = array(
+          "English" =&gt; $_POST['english'],
+          "Hindi" =&gt; $_POST['hindi'],
+          "Marathi" =&gt; $_POST['marathi'],
+          "Maths" =&gt; $_POST['maths'],
+          "Information Technology" =&gt; $_POST['it']
+      );
+      $total = 0;
+      foreach ($marks as $subject =&gt; $mark) {
+          echo $subject . ": " . $mark . "&lt;br&gt;";
+          $total += $mark;
+      }
+      $percentage = ($total / 500) * 100;
+      echo "Total Marks: $total / 500&lt;br&gt;Percentage: $percentage%";
+  }
+  ?&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="sop" id="sop-12"><h3>SOP 6</h3>
+<div class="codehead"><span>Complete code</span><button onclick="copyCode('code-12',this)" type="button">Copy Code</button></div>
+<pre><code id="code-12">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Electricity Bill&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;Electricity Bill Calculator&lt;/h2&gt;
+  &lt;form method="post"&gt;
+    Enter units consumed: &lt;input type="number" name="units" min="0" required&gt;
+    &lt;input type="submit" name="submit" value="Calculate Bill"&gt;
+  &lt;/form&gt;
+  &lt;?php
+  if (isset($_POST['submit'])) {
+      $units = (int)$_POST['units'];
+      if ($units &lt;= 100) {
+          $bill = $units * 4;
+      } elseif ($units &lt;= 200) {
+          $bill = (100 * 4) + (($units - 100) * 5);
+      } else {
+          $bill = (100 * 4) + (100 * 5) + (($units - 200) * 6);
+      }
+      echo "Units Consumed: $units&lt;br&gt;Electricity Bill: Rs. $bill";
+  }
+  ?&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article></section></main>
+<script>
+function copyCode(id,button){const text=document.getElementById(id).innerText;navigator.clipboard.writeText(text).then(()=>{const old=button.innerText;button.innerText='Copied!';setTimeout(()=>button.innerText=old,1200)}).catch(()=>{const range=document.createRange();range.selectNodeContents(document.getElementById(id));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);button.innerText='Select and copy';});}
+</script></body></html>
